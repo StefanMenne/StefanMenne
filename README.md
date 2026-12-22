@@ -16,7 +16,7 @@ Seit 2025 arbeite ich mit **generativer KI und LLMs**: als Microsoft Certified A
 | **NVIDIA Certified Professional – Generative AI and LLMs** (NCP-GENL) | NVIDIA | 07/2026 | [Prüfen](https://www.credly.com/badges/6496bdf8-543c-41f9-aeeb-781ba52f26ef/public_url) |
 | **NVIDIA Certified Associate – Generative AI and LLMs** (NCA-GENL) | NVIDIA | 03/2026 | [Prüfen](https://www.credly.com/badges/952c3bcf-1b19-42cf-8bd8-0a25fe9fccab/public_url) |
 | **ISTQB Certified Tester Foundation Level** (CTFL 4.0), mit Auszeichnung | iSQI / German Testing Board | 09/2026 | [Prüfen](https://zertdb.isqi.org/de/certification/verification/t/%24%21N-Ae%21%242v1z3gK%24L-i-) |
-| **SAFe for Teams** (5.1) | Scaled Agile | 09/2021 | |
+| **SAFe for Teams** (5.1) | Scaled Agile | 09/2021 (abgelaufen) | |
 
 ## 🔧 Schwerpunkte
 
