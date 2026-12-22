@@ -2,19 +2,30 @@
 
 Diplom-Informatiker (Universität Bonn) mit über 24 Jahren Erfahrung in der Automotive-Softwareentwicklung bei Continental / AUMOVIO.
 Meine Stationen: Grafik- und Kartensoftware, Bootloader-Entwicklung in C, dann zehn Jahre Integrationstest und CI/CD für Embedded-Plattformen.
-Seit 2025 arbeite ich mit **generativer KI und LLMs**: als NVIDIA Certified Professional, mit eigener KI-Hardware (NVIDIA GB10 Grace Blackwell) und mit **Claude Code** als täglichem Entwicklungswerkzeug.
+Seit 2025 arbeite ich mit **generativer KI und LLMs**: als Microsoft Certified Azure AI Apps and Agents Developer und NVIDIA Certified Professional, mit eigener KI-Hardware (NVIDIA GB10 Grace Blackwell) und mit **Claude Code** als täglichem Entwicklungswerkzeug.
 
 **Ich suche eine Stelle als KI-Entwickler, Softwareentwickler oder Testingenieur.**
 
 ---
 
+## 🎓 Zertifikate
+
+| Zertifikat | Anbieter | Datum | Nachweis |
+|---|---|---|---|
+| **Microsoft Certified: Azure AI Apps and Agents Developer Associate** (AI-103) | Microsoft | 12/2026 | [Prüfen](https://learn.microsoft.com/api/credentials/share/de-de/StefanMenne-9275/6EB09E232A1FE05C?sharingId=31CCF0F54A60E2C6) |
+| **NVIDIA Certified Professional – Generative AI and LLMs** (NCP-GENL) | NVIDIA | 07/2026 | [Prüfen](https://www.credly.com/badges/6496bdf8-543c-41f9-aeeb-781ba52f26ef/public_url) |
+| **NVIDIA Certified Associate – Generative AI and LLMs** (NCA-GENL) | NVIDIA | 03/2026 | [Prüfen](https://www.credly.com/badges/952c3bcf-1b19-42cf-8bd8-0a25fe9fccab/public_url) |
+| **ISTQB Certified Tester Foundation Level** (CTFL 4.0), mit Auszeichnung | iSQI / German Testing Board | 09/2026 | [Prüfen](https://zertdb.isqi.org/de/certification/verification/t/%24%21N-Ae%21%242v1z3gK%24L-i-) |
+| **SAFe for Teams** (5.1) | Scaled Agile | 09/2021 | |
+
 ## 🔧 Schwerpunkte
 
 - **Agentic Coding mit Claude Code:** seit März 2026 täglich im Einsatz. Ich schreibe eigene Skills, MCP-Server und Claude-Code-Plugins und steuere darüber auch meine lokalen KI-Modelle.
-- **Generative KI / LLMs:** selbst gehostete Modelle für Bild, Video, Sprache und 3D auf NVIDIA GB10, dazu vLLM, Ollama, llama.cpp und Docker
+- **Generative KI / LLMs:** selbst gehostete Modelle für Bild, Video, Sprache und 3D auf NVIDIA GB10, dazu vLLM, Ollama, llama.cpp und Docker. Eigenes RAG-System in Python mit ChromaDB, das PDF-Dokumente offline durchsuchbar macht.
 - **Softwareentwicklung:** C# / .NET, Python, C/C++, JavaScript, Desktop-Anwendungen (WinForms, Avalonia)
 - **Test & CI/CD:** automatisierte Tests (pytest, Playwright), Jenkins, GitHub Actions, Docker, Git, Requirements-Tracing (DOORS, Jira), Automotive SPICE
 - **Embedded:** Embedded Linux, Green Hills INTEGRITY, Android, Bare Metal, Bootloader / Flash-Update
+- **Sprachen:** Deutsch (Muttersprache), Englisch (verhandlungssicher)
 
 ## 🚀 Projekte
 
@@ -27,20 +38,13 @@ Seit 2025 arbeite ich mit **generativer KI und LLMs**: als NVIDIA Certified Prof
 
 ### Weitere Projekte (nicht öffentlich)
 
-- **smTrace:** Terminal- und Trace-Tool für serielle Schnittstellen, das große Datenmengen verarbeitet. Ich habe es 20 Jahre lang allein entwickelt und gepflegt. Es läuft weltweit an mehreren Continental-Standorten im Produktivbetrieb.
+- **smTrace:** Terminal- und Trace-Tool für serielle Schnittstellen, das große Datenmengen verarbeitet. Ich habe es 20 Jahre lang allein entwickelt und gepflegt. Es war bis Ende 2025 weltweit an mehreren Continental-Standorten im Produktivbetrieb.
 - **stChess:** Turnierverwaltung für Schachvereine. 1999 in C++ entstanden, 2004 nach C# portiert, mehrere Jahre kommerziell verkauft und heute Freeware.
 - **CI/CD-Toolchain für Embedded-Bootloader-Tests:** durchgängige Pipeline mit Docker, Python, Jenkins, Git, Jira und IBM DOORS.
 
-## 🎓 Zertifikate
+## 📚 Weiterbildung (Coursera)
 
-**Zertifizierungen**
-
-- NVIDIA Certified Professional – Generative AI and LLMs (NCP-GENL, 2026)
-- NVIDIA Certified Associate – Generative AI and LLMs (NCA-GENL, 2026)
-- ISTQB Certified Tester Foundation Level (2026)
-- SAFe for Teams (5.1) – Scaled Agile
-
-**Coursera** – 4 Abschlüsse mit 32 Kursen (06/2025 – 03/2026)
+4 Abschlüsse mit 32 Kursen (06/2025 – 03/2026)
 
 | Abschluss | Anbieter | Umfang | Datum |
 |---|---|---|---|
